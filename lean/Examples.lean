@@ -48,6 +48,7 @@ import GoldbachCircleToolkit.OscillatoryIntegralSmoothingKit
 import GoldbachCircleToolkit.WeilDispersionKit
 import GoldbachCircleToolkit.WindowCorrectionKit
 import GoldbachCircleToolkit.JunkValueKit
+import GoldbachCircleToolkit.BuchstabLevelKit
 
 namespace GoldbachCircleToolkitExamples
 
@@ -605,3 +606,11 @@ theorem junkValueDemo {δ : ℝ} (hδ : 0 < δ) :
   ⟨JunkValueKit.unguarded_l2_holds_at_every_scale hδ, JunkValueKit.spike_eLpNorm_two hδ⟩
 
 end GoldbachCircleToolkitExamples
+
+/-- End-to-end call of `GoldbachCircleToolkit.surv_card_split` at `n = 66`,
+where the window is `[22, 44]` and `⌊66^(1/3)⌋ = 4`. -/
+theorem buchstabLevelDemo :
+    (GoldbachCircleToolkit.band 66 4 27).card + (GoldbachCircleToolkit.surv 66 27).card
+      = (GoldbachCircleToolkit.surv 66 4).card := by
+  have h := GoldbachCircleToolkit.surv_card_split (n := 66) (by decide : (4 : Nat) <= 27)
+  omega

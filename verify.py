@@ -25,6 +25,9 @@ from pathlib import Path
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 AUDIT_DECLS = [
+    "GoldbachCircleToolkit.surv_card_buchstab",
+    "GoldbachCircleToolkit.surv_card_lanes",
+    "GoldbachCircleToolkit.level13_lower_of_band",
     "GoldbachCircleToolkit.sum_sqfree_q_div_totient_le",
     "GoldbachCircleToolkit.farey_integral_split",
     "GoldbachCircleToolkit.short_window_sobolev_envelope",

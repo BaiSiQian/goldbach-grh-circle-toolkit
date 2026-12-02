@@ -656,31 +656,6 @@
       "output": "findings on stdout; repo mode writes Markdown/JSON reports"
     },
     {
-      "id": "lemma_index",
-      "kind": "cli",
-      "stage": "discover",
-      "summary": "可导入引理索引：在 goldbach-proofs 主线上按常量/文本/名称检索 Conjectures.* 与 Main/New.* 的公开定理，标注种类（定理/证伪/拆题前提/空真）、RH/GRH 假设、有限区间、导入回放成本与引用数",
-      "path": "scripts/lemma_index.py",
-      "argv": [
-        "python",
-        "scripts/lemma_index.py",
-        "search",
-        "lemma-index.json.gz",
-        "--uses",
-        "Chebyshev.psi",
-        "sqrt"
-      ],
-      "requires": "Python 3.9+; 先运行 build 生成索引（需要 goldbach-proofs 检出）",
-      "output": "ranked matches with import line, cost and permalink; build writes a gzip JSON index"
-    },
-    {
-      "id": "LEMMA_INDEX",
-      "kind": "document",
-      "stage": "discover",
-      "summary": "引理索引使用说明：检索示例、排序规则、导入成本与局限",
-      "path": "docs/LEMMA_INDEX.md"
-    },
-    {
       "id": "certify_uncond_k5_k6_exact",
       "kind": "experiment",
       "stage": "sieve-linnik",
@@ -947,6 +922,22 @@
       "stage": "verify",
       "summary": "垃圾值陷阱指南：桌面事件（Li–Liu 反证、Ratios 空真结案）、审计规则、陈述撰写守卫清单",
       "path": "docs/JUNK_VALUES.md"
+    },
+    {
+      "id": "BuchstabLevelKit",
+      "kind": "lean",
+      "stage": "iterate",
+      "summary": "Buchstab first-hit bookkeeping for the middle-third pair sieve: exact band split, box-weight telescope (log 2), minFac multiplicativity, and the band-to-cofactor-lane transport.",
+      "path": "lean/GoldbachCircleToolkit/BuchstabLevelKit.lean",
+      "symbols": [
+        "surv_card_buchstab",
+        "surv_card_lanes",
+        "level13_lower_of_band"
+      ],
+      "import": "GoldbachCircleToolkit.BuchstabLevelKit",
+      "imports": [
+        "Mathlib"
+      ]
     }
   ]
 }
