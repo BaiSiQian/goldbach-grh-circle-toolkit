@@ -451,7 +451,7 @@ theorem surv_card_lanes {n z z' : ℕ} (hn : 6 ≤ n) (hz : z ≤ z') :
 
 /-! ## Stage 4a: the gap pinned as a single hypothesis
 
-From `#S(n,z) = #S(n,z') + #band(z,z')` and the coarse lower bound at `z`, a bound on the
+From `card(S(n,z)) = card(S(n,z')) + card(band(z,z'))` and the coarse lower bound at `z`, a bound on the
 middle band yields the level-`z'` lower bound.  The second version shows why the `V(sqrt n)/4`
 slack of the site's `first-hit-middle` is *not* enough: it loses `3 V(sqrt n)/8`.
 -/
