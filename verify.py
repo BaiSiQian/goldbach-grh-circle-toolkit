@@ -263,6 +263,17 @@ AUDIT_DECLS = [
     "JunkValueKit.zeta_at_one",
     "JunkValueKit.gamma_at_zero",
     "JunkValueKit.gamma_at_neg_nat",
+    "MixedRadixRepresentation.encode_add",
+    "MixedRadixRepresentation.encode_lt_radix_product",
+    "MixedRadixRepresentation.encode_inj_of_lt",
+    "MixedRadixRepresentation.digit_representation_product",
+    "MixedRadixPrefix.encode_split",
+    "MixedRadixPrefix.mod_radix_product_eq_prefix",
+    "MixedRadixPrefix.same_low_residue_iff",
+    "MixedRadixEnergy.encoded_targets_eq_sum_image",
+    "MixedRadixEnergy.encoded_moments_factor",
+    "MixedRadixWeightedResidue.weighted_sum_at_low_digits",
+    "GoldbachCircleToolkitExamples.mixedRadixTwentyFourDemo",
     "GoldbachCircleToolkitExamples.shortWindowSobolevDemo",
     "GoldbachCircleToolkitExamples.greedyHittingSetDemo",
     "GoldbachCircleToolkitExamples.vinogradovHalfDemo",
@@ -303,6 +314,8 @@ AUDIT_DECLS = [
     "GoldbachCircleToolkitExamples.weilDispersionOneThirdMarginDemo",
     "GoldbachCircleToolkitExamples.windowCorrectionDemo",
     "GoldbachCircleToolkitExamples.junkValueDemo",
+    "GoldbachCircleToolkit.ResidueGoldbachMoment.residue_second_moment",
+    "GoldbachCircleToolkitExamples.residueSecondMomentDemo",
 ]
 
 
